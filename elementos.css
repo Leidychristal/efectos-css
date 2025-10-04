@@ -1,0 +1,127 @@
+.cuadrado{
+    border-style: hidden;
+}
+.pentagono{
+    width: 100px;
+    height: 100px;
+    background: purple;
+    clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+    margin: 20px;
+    padding: 20px;
+}.hexagono{
+    width: 100px;
+    height: 100px;
+    background: green;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    margin: 20px;
+    padding: 20px;
+    transition: 2s ease;
+}
+.circulos{
+    border-radius: 50%;
+}
+.circulos1{
+    border-radius: 50%;
+}
+.circulos2{
+    border-radius: 50%;
+}
+.leaf {
+  --size: 50px;
+  --gradient: linear-gradient(limegreen, darkgreen);
+  background: var(--gradient);
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50% 0 50% 0;
+}
+h3{
+    background-color: black;
+}
+.rectangulo{
+ background-color: rgb(93, 30, 210);
+ width: 20px;  
+ height: 75px; 
+ margin: o;
+}
+.trompo{
+    border-radius: 30% 0 20px;
+box-shadow: 20px 5ch 20px snow;
+
+}
+.parallelogram{
+  width: 155px;
+  height: 275px;
+  background: linear-gradient(90deg,#7c3aed,#60a5fa);
+  box-shadow: 0 10px 28px rgba(124,58,237,0.15);
+  position: relative;
+   transform: skewX(-20deg);
+ animation: paraPulse  ease-in-out infinite;
+}
+
+ 
+
+.anillo{
+  width: 20%;
+  height: 30px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  box-shadow: 0 12px 30px rgba(124,58,237,0.12);
+  position: relative;
+  animation: ringRotate 9s linear infinite;
+   transition: transform .24s ease, filter .24s ease
+}
+.pill{
+  width:160px;
+  height:48px;
+  background:linear-gradient(90deg,#60a5fa,#07b924);
+  border-radius:999px;
+  transition:transform .2s ease, box-shadow .2s ease;
+
+}  
+.dot{
+  width:36px;
+  height:36px;
+  border-radius:50%;
+  background:#fb7185;
+  transition:transform 2s ease;
+}
+
+.tag{
+  width:110px;
+  height:48px;
+  border-radius:8px;
+  clip-path:polygon(0 0, 85% 0, 100% 50%, 85% 100%, 0 100%);
+  transition:transform 22s ease;
+}
+.rounded-card{
+  width:120px;
+  height:84px;
+  background:linear-gradient(180deg,#fff3,#ffffff06);
+  border-radius:24px;
+  border:4px solid rgba(19, 12, 12, 0.06);
+  transition:transform 22s ease, 
+  border-color .22s ease;
+}
+.cilindro{
+  width:90px;
+  height:120px;
+  border-radius:50px;
+  background:linear-gradient(180deg,#d88c29,#0fca4d);
+  box-shadow:inset 0 -8px 18px rgba(0,0,0,.12)
+}
+.rombo2{ 
+    width:90px;
+    height:90px;
+    background:linear-gradient(135deg,#85807b,#ffc6ff); 
+   transform:rotate(45deg); 
+    border-radius:6px 
+
+}
+.estrella-simple {
+    width: 110px;
+    height: 110px;
+    background: linear-gradient(180deg,#e0f13e,#ffb4a2);
+    clip-path: polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 72%,21% 91%,32% 57%,2% 35%,39% 35%);
+    transition: transform 0.3s ease;
+}
+
